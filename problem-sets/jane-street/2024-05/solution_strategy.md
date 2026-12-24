@@ -29,4 +29,6 @@
 ### Key Programming Challenges
 
 - Figure out how to quickly create subgraphs from the main graph and to modify the graph with the masks.
-- Saving potential solutions efficiently. Saving as binary maybe
+- Saving potential solutions efficiently. Saving as binary maybe.
+- Trying to keep things in memory as much as possible.
+- Cleanly saving solutions so they can be loaded into memory efficiently. Saving by mask maybe. Do not accidentally overwrite file if it exists already. Ability to pause and resume finding solution.
